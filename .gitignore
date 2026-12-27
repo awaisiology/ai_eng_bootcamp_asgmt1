@@ -1,0 +1,6 @@
+.venv/
+.pytest_tmp/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+output/*.parquet
